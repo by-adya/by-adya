@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 🔭 I’m currently working on **full-stack projects and AI/ML applications**<br><br>👯 I’m looking to collaborate on **open-source projects, web development, and machine learning**<br><br>🤝 I’m looking for help with **DSA, system design, and writing better, more efficient code**<br><br>🌱 I’m currently learning **C++, DSA, SQL, web development, and machine learning**<br><br>💬 Ask me about **Python, C++, DBMS, machine learning, and my projects**<br><br>⚡ Fun fact: **I love turning ideas into projects and learning by building things!**
 
 
