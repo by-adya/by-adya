@@ -1,5 +1,5 @@
 # About Me:
-🔭 I’m currently working on **full-stack projects and AI/ML applications**<br><br>👯 I’m looking to collaborate on **open-source projects, web development, and machine learning**<br><br>🤝 I’m looking for help with **DSA, system design, and writing better, more efficient code**<br><br>🌱 I’m currently learning **C++, DSA, SQL, web development, and machine learning**<br><br>💬 Ask me about **Python, C++, DBMS, machine learning, and my projects**<br><br>⚡ Fun fact: **I love turning ideas into projects and learning by building things!**
+I’m currently working on **full-stack projects and AI/ML applications**<br><br> I’m looking to collaborate on **open-source projects, web development, and machine learning**<br><br> I’m looking for help with **DSA, system design, and writing better, more efficient code**<br><br> I’m currently learning **C++, DSA, SQL, web development, and machine learning**<br><br>💬 Ask me about **Python, C++, DBMS, machine learning, and my projects**<br><br> Fun fact: **I love turning ideas into projects and learning by building things!**
 
 
 [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:adyakumari0507@gmail.com) 
